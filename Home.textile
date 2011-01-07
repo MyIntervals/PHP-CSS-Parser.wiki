@@ -1,1 +1,3 @@
 Welcome to the PHP-CSS-Parser wiki!
+
+Visit the [[PHPDoc|http://sabberworm.github.com/PHP-CSS-Parser/]]
