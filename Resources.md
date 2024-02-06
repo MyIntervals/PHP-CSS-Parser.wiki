@@ -1,0 +1,3 @@
+- [CSS syntax](https://www.w3.org/TR/css-syntax-3/)
+- [CSS on MDN](https://developer.mozilla.org/en-US/docs/Web/CSS)
+- [CSS parsing testsuite](https://github.com/CourtBouillon/css-parsing-tests)
