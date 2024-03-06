@@ -1,5 +1,5 @@
 Welcome to the PHP-CSS-Parser wiki!
 
-Visit the [[PHPDoc|https://sabberworm.github.io/PHP-CSS-Parser/]]
+Visit the [[PHPDoc|https://myintervals.github.io/PHP-CSS-Parser/]]
 
 "Resources":https://github.com/sabberworm/PHP-CSS-Parser/wiki/Resources
